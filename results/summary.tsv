@@ -1,0 +1,3 @@
+file	reads	mean_len	gc_pct	dup_reads
+data/r1.fq	100000	100.0	50.79	15
+data/r2.fq	100000	100.0	50.80	12
